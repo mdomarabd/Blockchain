@@ -1,0 +1,7 @@
+Deploy the same repository six times as services:
+teacher-node (NODE_NAME=teacher)
+student1-node (NODE_NAME=student1)
+student2-node (NODE_NAME=student2)
+registrar-node (NODE_NAME=registrar)
+dean-node (NODE_NAME=dean)
+streamlit-app (Streamlit start command in README.md)
